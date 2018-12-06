@@ -22,6 +22,5 @@ Hacemos uso de **UIAutomatorview** para inspeccionar los ids de la UI y facilita
 
 Una vez generado los scripts de calabash para la ejecución de e2e, se ejecutaron los siguientes steps sobre el APK base:
 
-[Steps](https://github.com/torrh/automation-testing-mileage/blob/master/features/my_first.feature)
-
+[Script calabash](https://github.com/torrh/automation-testing-mileage/blob/master/features/my_first.feature)
 
