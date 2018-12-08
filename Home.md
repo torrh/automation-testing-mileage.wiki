@@ -7,6 +7,8 @@
 * 201410811
 * Parcial final
 
+### Estrategia de pruebas Mileage App
+
 ## Fase de exploración:
 
 ### 1. Guardar fillUp
@@ -71,5 +73,4 @@ Infraestructura
 * Android: 8.0
 * CPU/ABI: x86
 * Size on disk: 3.9GB
-
 
