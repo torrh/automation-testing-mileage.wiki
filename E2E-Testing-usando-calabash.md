@@ -436,12 +436,7 @@ cucumber features/my_first.feature:186 # Scenario: As a valid user I can edit se
 
 
 
-
-
-
-
-
-
+**Una vez se concluyen las pruebas de e2e con calabash sobre 40 APks, se determinar que 14 mutantes fueron encontrados.**
 
 
 
