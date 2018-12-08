@@ -1,4 +1,11 @@
-# Estrategia de pruebas Mileage App!
+
+<p align="center">
+  <img width="592" height="262" src="https://github.com/torrh/automation-testing-mileage/blob/master/AssetsReadme/logo.png">
+</p>
+
+* Hawer Alberto Torres Castaneda
+* 201410811
+* Parcial final
 
 ## Fase de exploración:
 
@@ -64,7 +71,5 @@ Infraestructura
 * Android: 8.0
 * CPU/ABI: x86
 * Size on disk: 3.9GB
-
-
 
 
